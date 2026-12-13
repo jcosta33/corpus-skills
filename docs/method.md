@@ -249,7 +249,7 @@ authority.
 
 ## Universal methods
 
-Methods that write no artifact install from [jcosta33/skills](https://github.com/jcosta33/skills):
+Methods that write no artifact install from [jcosta33/workflow-skills](https://github.com/jcosta33/workflow-skills):
 `bulletproof`, `debloat`, `dissect`, `drill`, `panel`, `revolver`, and `settle`. Corpus states where
 they are and asserts nothing about their contents.
 

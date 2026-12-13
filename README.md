@@ -1,20 +1,27 @@
-# Corpus
+# Corpus skills
 
-**Standalone skills that write durable, evidence-bound working artifacts for agent work.**
-
-Agents get the mechanical work; humans keep intent, material decisions, and acceptance. Each skill
-installs on its own and writes one plain-Markdown artifact outside your repository. Your harness
-writes the code.
+Use Corpus to write durable Markdown artifacts for engineering work. Each skill writes one
+artifact outside the repository. Invoke it explicitly when the work calls for it.
 
 ## Install
 
-```bash
-npx skills add jcosta33/corpus -g
+Install the catalog globally or pick one skill.
+
+```sh
+npx skills add jcosta33/corpus-skills -g
+npx skills add jcosta33/corpus-skills --skill corpus-spec -g
 ```
 
-That installs the [artifact authors](skills/README.md). Universal working methods such as
-verification, review, deliberation, sequencing, and compression install separately from
-[jcosta33/skills](https://github.com/jcosta33/skills).
+## Catalog
+
+Choose a [Corpus author](skills/README.md) by the question you need to answer.
+
+| Skill | Question |
+| --- | --- |
+| [corpus-spec](skills/corpus-spec/SKILL.md) | What must the change do and how can we verify it? |
+| [corpus-audit](skills/corpus-audit/SKILL.md) | What exists today and what evidence supports that account? |
+| [corpus-research](skills/corpus-research/SKILL.md) | What evidence would settle a decision? |
+| [corpus-campaign](skills/corpus-campaign/SKILL.md) | What outcome must survive several pull requests and sessions? |
 
 ## Use the least structure that pays
 
@@ -60,3 +67,16 @@ repository that owns them.
 
 Start with [the method](docs/method.md). Exact shapes live in [formats](docs/formats.md) and terms in
 the [glossary](docs/glossary.md). Decision history lives in the [ADR ledger](docs/adrs/README.md).
+
+## Verify
+
+Run `sh scripts/lint-all.sh` to check the decision history and artifact skills.
+
+## Related catalogs
+
+Each catalog works independently.
+
+| Catalog | Use | Install |
+| --- | --- | --- |
+| [atomic-skills](https://github.com/jcosta33/atomic-skills) | Short conversational tasks such as judging a proposal or reporting progress. | `npx skills add jcosta33/atomic-skills -g` |
+| [workflow-skills](https://github.com/jcosta33/workflow-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/workflow-skills -g` |

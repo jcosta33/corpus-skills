@@ -10,7 +10,7 @@ artifacts. It holds no runtime.
 - Human artifact shapes: `docs/formats.md`.
 - Empirical sources: `docs/research/sources.md`.
 - Artifact-author skills and their design evidence: `skills/`.
-- Universal working methods: `jcosta33/skills`.
+- Universal working methods: `jcosta33/workflow-skills`. Conversational tasks: `jcosta33/atomic-skills`.
 
 A contract change travels as a unit. Half-updated truth is still wrong.
 
