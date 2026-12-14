@@ -20,7 +20,7 @@
 | **Finding** | A lesson candidate. It is not an artifact type. |
 | **Native memory** | A harness-provided durable memory surface, used only when supported. |
 | **Artifact disposition** | The human close choice for a complete artifact set: Delete, Leave, or Promote. |
-| **Universal methods** | Skills that write no artifact (`bulletproof`, `debloat`, `dissect`, `drill`, `panel`, `revolver`, `settle`); they install from `jcosta33/workflow-skills`. |
+| **Universal methods** | Skills that write no artifact (`bulletproof`, `debloat`, `dissect`, `drill`, `panel`, `revolver`, `settle`); they install from `jcosta33/arrangement-skills`. |
 
 Working artifacts direct live work. After close, code, tests, maintained project records, and
 supported native memory carry durable truth.
