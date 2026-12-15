@@ -249,9 +249,9 @@ authority.
 
 ## Universal methods
 
-Methods that write no artifact install from [jcosta33/arrangement-skills](https://github.com/jcosta33/arrangement-skills):
-`bulletproof`, `debloat`, `dissect`, `drill`, `panel`, `revolver`, and `settle`. Corpus states where
-they are and asserts nothing about their contents.
+Install `debloat`, `dissect`, `drill`, `panel`, `revolver` and `settle` from
+[jcosta33/arrangement-skills](https://github.com/jcosta33/arrangement-skills).
+Install `yousure` from [jcosta33/motif-skills](https://github.com/jcosta33/motif-skills).
 
 ## Principles
 
