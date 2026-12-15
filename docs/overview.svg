@@ -1,45 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 454" width="960" height="454" role="img" aria-label="Choose an artifact for a filtered CSV export">
-<title>Choose an artifact for a filtered CSV export</title>
-<rect x="0" y="0" width="960" height="454" rx="22" fill="#101a2d"/>
-<path d="M35 36v10" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M42 30v22" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M49 24v34" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M56 32v18" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M63 28v26" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M70 36v10" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<text x="89" y="48" fill="#ffcf78" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="2">CORPUS   /   CHOOSE AN ARTIFACT</text>
-<text x="924" y="48" fill="#bfcbe0" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end" letter-spacing="2">FILTERED CSV EXPORT</text>
-<path d="M34 80H926" stroke="#50627e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<rect x="34" y="105" width="438" height="151" rx="15" fill="#96bcff"/>
-<text x="57" y="148" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Audit</text>
-<text x="57" y="193" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">What does export do today?</text>
-<text x="57" y="225" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Trace filters from UI to query.</text>
-<path d="M394 128h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M394 136h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M394 144h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M394 152h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<rect x="488" y="105" width="438" height="151" rx="15" fill="#ff9778"/>
-<text x="511" y="148" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Research</text>
-<text x="511" y="193" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Which format fits our users?</text>
-<text x="511" y="225" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Compare CSV and XLSX.</text>
-<path d="M848 128h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M848 136h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M848 144h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M848 152h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<rect x="34" y="274" width="438" height="151" rx="15" fill="#ffcf78"/>
-<text x="57" y="317" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Spec</text>
-<text x="57" y="362" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">What must stay true?</text>
-<text x="57" y="394" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Only matching rows appear.</text>
-<path d="M394 297h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M394 305h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M394 313h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M394 321h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<rect x="488" y="274" width="438" height="151" rx="15" fill="#7ee4be"/>
-<text x="511" y="317" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Campaign</text>
-<text x="511" y="362" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">What spans several PRs?</text>
-<text x="511" y="394" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Coordinate the API and UI.</text>
-<path d="M848 297h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M848 305h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M848 313h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M848 321h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" width="960" height="526" role="img" aria-labelledby="title description">
+  <title id="title">Corpus · Pick the document you need</title>
+  <desc id="description">An audit records observed behavior, research weighs alternatives, a spec gives a verifiable requirement and a campaign maps work across pull requests.</desc>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #eaeaea; text-anchor: middle }
+    .label { font-size: 18px; font-weight: 700; letter-spacing: 2px }
+    .cmd { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #ff994d; font-weight: 600 }
+    .accent { fill: #ff994d }
+    .note { fill: #c8c0b9; font-size: 20px }
+    .wire { fill: none; stroke: #b88868; stroke-width: 2.5; stroke-linejoin: round }
+  </style>
+  <rect width="960" height="526" rx="12" fill="#020100"/>
+  <g class="label">
+    <path d="M37 36v10m7-16v22m7-28v34m7-26v18m7-22v26m7-18v10" fill="none" stroke="#ff994d" stroke-width="4" stroke-linecap="round"/>
+    <text x="93" y="48" class="accent" style="text-anchor:start">CORPUS / WHAT TO WRITE DOWN</text>
+    <text x="925" y="48" style="text-anchor:end;fill:#c8c0b9">MARKDOWN</text>
+  </g>
+<path d="M34 78H926" stroke="#39332e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="34" y="106" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
+<text x="56" y="145" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Audit</text>
+<path d="M407 125h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="56" y="186" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">What happens today?</text>
+<text x="56" y="216" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Trace the code and cite the evidence.</text>
+<path d="M56 235h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="56" y="270" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Back restarts the song after 3s.”</text>
+<rect x="488" y="106" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
+<text x="510" y="145" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Research</text>
+<path d="M861 125h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="510" y="186" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">Which option fits?</text>
+<text x="510" y="216" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Compare options against constraints.</text>
+<path d="M510 235h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="510" y="270" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“A tap is quick. Scrubbing is precise.”</text>
+<rect x="34" y="311" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
+<text x="56" y="350" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Spec</text>
+<path d="M407 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="56" y="391" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">What must be true?</text>
+<text x="56" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Pair requirements with a way to test.</text>
+<path d="M56 440h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="56" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Rewind 10s from 0:06. Expect 0:00.”</text>
+<rect x="488" y="311" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
+<text x="510" y="350" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Campaign</text>
+<path d="M861 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="510" y="391" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">How do we ship this across PRs?</text>
+<text x="510" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Map owners, dependencies and proof.</text>
+<path d="M510 440h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="510" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Land seeking before wiring the UI.”</text>
 </svg>

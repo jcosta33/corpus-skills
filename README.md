@@ -1,18 +1,19 @@
 # Corpus skills
 
-Write a Markdown document that another person or session can pick up later.
-Start with the question that keeps coming up. Choose the one artifact that answers it.
+Corpus gives the next person or agent a Markdown document they can work
+from. Choose the question that needs a lasting answer. A single artifact
+may be enough.
 
-![For a filtered CSV export, an audit traces current behavior, research compares formats, a spec defines which rows belong and a campaign coordinates API and UI work.](docs/overview.svg)
+![An audit records how playback works today. Research compares gestures. A spec pins down rewind behavior. A campaign names who ships each part and in what order.](docs/overview.svg)
 
 ## Choose an artifact
 
-| What do you need to know? | Try this request |
+| What needs to survive the conversation? | Ask for… |
 | --- | --- |
-| What happens today? | [`$corpus-audit`](skills/corpus-audit/SKILL.md) Trace the date filter from the report to the export query. Show where it gets lost. |
-| What would settle a choice? | [`$corpus-research`](skills/corpus-research/SKILL.md) Compare CSV and XLSX against the tools our customers use. |
-| What must hold after the change? | [`$corpus-spec`](skills/corpus-spec/SKILL.md) Define which rows belong in the export and how to test the boundaries. |
-| What spans multiple PRs? | [`$corpus-campaign`](skills/corpus-campaign/SKILL.md) Plan the API and UI changes so each can ship safely. |
+| The facts behind a bug report | [`$corpus-audit`](skills/corpus-audit/SKILL.md) Trace what the Back button does today. Cite the code and tests for each case. |
+| The reasoning behind a choice | [`$corpus-research`](skills/corpus-research/SKILL.md) Compare a fixed rewind interval with scrubbing. Identify what evidence would change the choice. |
+| Agreement on the intended behavior | [`$corpus-spec`](skills/corpus-spec/SKILL.md) Define rewind at the start of a song and give a test for each boundary. |
+| A way to resume work across PRs | [`$corpus-campaign`](skills/corpus-campaign/SKILL.md) Map the engine and player changes, who owns each, and how to verify them together. |
 
 ## Install
 
@@ -25,17 +26,18 @@ npx skills add jcosta33/corpus-skills --skill corpus-spec -g
 
 ## When a sentence is enough
 
-> Fix the export button label and verify the new label in the report.
+> Correct the spelling of “Rewind” and verify it in the player.
 
 Keep a change like this in the conversation or PR. Record the result and have
-someone independent review the final change and evidence. When several people
-need to agree on behavior, a spec can give them a testable example.
+someone independent review the final change and evidence. A boundary condition
+that multiple implementations must agree on can justify a spec.
 
 ```markdown
-### AC-001 - CSV export honors the selected date range
-- When: a user exports a filtered report
-- Then: the export endpoint MUST filter rows to the selected date range before generating the CSV
-- Verify with: `pnpm test:run export-date-range-filter`
+### AC-001 - Rewind stops at the beginning of the current song
+- When a listener rewinds ten seconds from 0:06, playback MUST resume at 0:00
+  in the same song.
+- Verify by playing the second song in a queue, rewinding at 0:06 and
+  checking the song ID, playback position and queue order.
 ```
 
 Artifacts live outside the repository but on its volume, at
