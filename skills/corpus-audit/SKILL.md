@@ -1,12 +1,14 @@
 ---
 name: corpus-audit
-description: Use only when the user explicitly asks for an audit. Never invoke on your own initiative.
+description: Audit current behavior from direct evidence.
 disable-model-invocation: true
 ---
 
 # Corpus Audit
 
-Map or assess present code from direct evidence. Use only when the user explicitly asks for an audit, usually after a change broke because present behavior, ownership, or risk was misread. It covers current-state maps, debt surveys, cleanup or quality assessments, single-implementation benchmarks, and fresh passes over prior audits, not conformance review against a spec, tracing one narrow path, adversarial review, or option research. Never invoke on your own initiative.
+Map current behavior, ownership and risks from direct evidence. Cover present-state maps,
+debt surveys, cleanup assessments, benchmarks of a single implementation or a fresh audit.
+Keep spec conformance, single-path tracing, adversarial review and option research separate.
 
 Observe. Prove. Prescribe nothing.
 

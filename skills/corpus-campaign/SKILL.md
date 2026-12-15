@@ -1,12 +1,14 @@
 ---
 name: corpus-campaign
-description: Use only when the user explicitly asks for a campaign. Never invoke on your own initiative.
+description: Plan a goal across multiple pull requests.
 disable-model-invocation: true
 ---
 
 # Corpus Campaign
 
-Write or revise a restartable goal contract for one delivery campaign that spans several pull requests. Use only when the user explicitly asks for a campaign, usually after a multi-pull-request goal lost its thread across sessions or workers. It needs dependency-aware, write-disjoint streams, a project-native progress ledger, and named delivery authorities, not a goal that fits one pull request or a plan alone. Never invoke on your own initiative.
+Write or revise a goal that spans several pull requests and can resume across sessions.
+Show dependencies, separate work so changes do not overlap, track progress in the project
+and name who can authorize delivery. Leave single-PR tasks outside the campaign.
 
 Snapshots rot. Goals survive.
 

@@ -1,12 +1,14 @@
 ---
 name: corpus-research
-description: Use only when the user explicitly asks for research. Never invoke on your own initiative.
+description: Gather evidence for a decision.
 disable-model-invocation: true
 ---
 
 # Corpus Research
 
-Research a decision until evidence can carry it. Use only when the user explicitly asks for research, usually after a decision went wrong or stalled for lack of evidence. It covers comparing options, evaluating APIs, libraries, products, or licenses, and establishing how a standard, platform, or product behaves, not checking one settled claim, assessing present code, or writing requirements. Never invoke on your own initiative.
+Research a decision until the evidence supports a choice. Compare options, evaluate APIs,
+libraries, products or licenses, or establish how a standard, platform or product behaves.
+Keep single-claim verification, code audits and requirements outside this inquiry.
 
 One question. Fit evidence. No counterfeit certainty.
 

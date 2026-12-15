@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 454" width="960" height="454" role="img" aria-label="Choose an artifact for a filtered CSV export">
+<title>Choose an artifact for a filtered CSV export</title>
+<rect x="0" y="0" width="960" height="454" rx="22" fill="#101a2d"/>
+<path d="M35 36v10" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M42 30v22" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M49 24v34" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M56 32v18" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M63 28v26" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M70 36v10" stroke="#ffcf78" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="89" y="48" fill="#ffcf78" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="2">CORPUS   /   CHOOSE AN ARTIFACT</text>
+<text x="924" y="48" fill="#bfcbe0" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end" letter-spacing="2">FILTERED CSV EXPORT</text>
+<path d="M34 80H926" stroke="#50627e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="34" y="105" width="438" height="151" rx="15" fill="#96bcff"/>
+<text x="57" y="148" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Audit</text>
+<text x="57" y="193" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">What does export do today?</text>
+<text x="57" y="225" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Trace filters from UI to query.</text>
+<path d="M394 128h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M394 136h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M394 144h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M394 152h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="488" y="105" width="438" height="151" rx="15" fill="#ff9778"/>
+<text x="511" y="148" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Research</text>
+<text x="511" y="193" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Which format fits our users?</text>
+<text x="511" y="225" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Compare CSV and XLSX.</text>
+<path d="M848 128h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M848 136h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M848 144h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M848 152h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="34" y="274" width="438" height="151" rx="15" fill="#ffcf78"/>
+<text x="57" y="317" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Spec</text>
+<text x="57" y="362" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">What must stay true?</text>
+<text x="57" y="394" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Only matching rows appear.</text>
+<path d="M394 297h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M394 305h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M394 313h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M394 321h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="488" y="274" width="438" height="151" rx="15" fill="#7ee4be"/>
+<text x="511" y="317" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Campaign</text>
+<text x="511" y="362" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">What spans several PRs?</text>
+<text x="511" y="394" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Coordinate the API and UI.</text>
+<path d="M848 297h23" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M848 305h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M848 313h36" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M848 321h48" stroke="#101a2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</svg>

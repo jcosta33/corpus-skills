@@ -21,11 +21,11 @@ Control strength differs by harness:
   which keeps it and its description out of Claude's context until `/name` runs, and ships
   `agents/openai.yaml` with `allow_implicit_invocation: false`, which stops Codex from selecting it
   while explicit `$name` still works.
-- **Advisory** in every other harness. The description says to use the skill only when the user
-  explicitly asks; nothing else enforces it.
+- **Client-dependent** elsewhere. A client that ignores both controls may still select a
+  skill automatically. Verify its behavior before making the skill available.
 
-`sh scripts/lint-artifact-skills.sh` rejects a skill missing either control or the description
-wording.
+`sh scripts/lint-artifact-skills.sh` checks both native controls and rejects invocation
+boilerplate. The description identifies the work. The body explains how to do it.
 
 ## Proportional rigor
 

@@ -178,8 +178,6 @@ if find "$ROOT/skills" -type f ! -name '*.md' ! -path "$ROOT/skills/*/agents/ope
 fi
 codex_policy='policy:
   allow_implicit_invocation: false'
-manual_only='Use only when the user explicitly asks for'
-manual_close='Never invoke on your own initiative.'
 if find "$ROOT/skills" -type l | grep -q .; then
   echo "skill payload contains a symlink" >&2; exit 1
 fi
@@ -192,10 +190,9 @@ for file in "$ROOT"/skills/*/SKILL.md; do
   if printf '%s\n' "$description" | grep -Eqi "(^|[^[:alnum:]-])$name([^[:alnum:]-]|$)"; then
     echo "skill description names itself: $name" >&2; exit 1
   fi
-  case "$description" in
-    *"$manual_only"*"$manual_close") ;;
-    *) echo "skill description must state manual-only invocation: $name" >&2; exit 1 ;;
-  esac
+  if grep -Eiq 'Manual only[.]|Use only when the user|Never invoke on your own initiative' "$file"; then
+    echo "keep invocation rules in native controls: $name" >&2; exit 1
+  fi
   test -f "$folder/agents/openai.yaml" && test "$(cat "$folder/agents/openai.yaml")" = "$codex_policy" || {
     echo "Codex manual-only policy missing or altered: $name/agents/openai.yaml" >&2; exit 1
   }

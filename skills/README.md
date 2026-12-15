@@ -30,9 +30,9 @@ or Promote. Universal working methods that create no artifact live in
 
 - Keep frontmatter `name`, a directive `description` that names the work, never the skill, and
   `disable-model-invocation: true`.
-- Keep every skill manual-only. The description contains `Use only when the user explicitly asks
-  for` and ends `Never invoke on your own initiative.` Frame it as a response to a failure, not a
-  precaution. The [method](../docs/method.md) states each harness's control strength.
+- Keep every skill manual-only through both native controls. Describe the work in a short
+  sentence and start the body with the task. See [the method](../docs/method.md)
+  for the limits of these controls.
 - Preserve standalone operation and Markdown-only skill content. Depend on no sibling skill,
   decision record, shared boilerplate, or repository file.
 - Keep the body under 500 lines.

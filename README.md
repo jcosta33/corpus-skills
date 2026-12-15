@@ -1,7 +1,18 @@
 # Corpus skills
 
-Use Corpus to write durable Markdown artifacts for engineering work. Each skill writes one
-artifact outside the repository. Invoke it explicitly when the work calls for it.
+Write a Markdown document that another person or session can pick up later.
+Start with the question that keeps coming up. Choose the one artifact that answers it.
+
+![For a filtered CSV export, an audit traces current behavior, research compares formats, a spec defines which rows belong and a campaign coordinates API and UI work.](docs/overview.svg)
+
+## Choose an artifact
+
+| What do you need to know? | Try this request |
+| --- | --- |
+| What happens today? | [`$corpus-audit`](skills/corpus-audit/SKILL.md) Trace the date filter from the report to the export query. Show where it gets lost. |
+| What would settle a choice? | [`$corpus-research`](skills/corpus-research/SKILL.md) Compare CSV and XLSX against the tools our customers use. |
+| What must hold after the change? | [`$corpus-spec`](skills/corpus-spec/SKILL.md) Define which rows belong in the export and how to test the boundaries. |
+| What spans multiple PRs? | [`$corpus-campaign`](skills/corpus-campaign/SKILL.md) Plan the API and UI changes so each can ship safely. |
 
 ## Install
 
@@ -12,32 +23,13 @@ npx skills add jcosta33/corpus-skills -g
 npx skills add jcosta33/corpus-skills --skill corpus-spec -g
 ```
 
-## Catalog
+## When a sentence is enough
 
-Choose a [Corpus author](skills/README.md) by the question you need to answer.
+> Fix the export button label and verify the new label in the report.
 
-| Skill | Question |
-| --- | --- |
-| [corpus-spec](skills/corpus-spec/SKILL.md) | What must the change do and how can we verify it? |
-| [corpus-audit](skills/corpus-audit/SKILL.md) | What exists today and what evidence supports that account? |
-| [corpus-research](skills/corpus-research/SKILL.md) | What evidence would settle a decision? |
-| [corpus-campaign](skills/corpus-campaign/SKILL.md) | What outcome must survive several pull requests and sessions? |
-
-## Use the least structure that pays
-
-A trivial fix needs no file. Paperwork is not progress:
-
-```text
-Fix: expired refresh tokens must redirect to /login, not 500.
-Verify with: pnpm test:run auth-refresh-expired-token
-```
-
-Implement it, run the command, and preserve the output. Close it through direct non-implementer
-review of the final diff and output in the project's native PR, CI, or conversation surface. No
-artifact needed.
-
-When intent needs a structured working contract, `corpus-spec` writes a spec with observable
-requirements:
+Keep a change like this in the conversation or PR. Record the result and have
+someone independent review the final change and evidence. When several people
+need to agree on behavior, a spec can give them a testable example.
 
 ```markdown
 ### AC-001 - CSV export honors the selected date range
@@ -49,24 +41,13 @@ requirements:
 Artifacts live outside the repository but on its volume, at
 `<root>/.agents/artifacts/<workspace>/<ID>.md`, and move by absolute path. See [where artifacts live](docs/method.md#where-artifacts-live).
 
-## Method
+## How Corpus fits
 
-Every change states intent, receives review, and decides what it taught. Extra structure must pay
-for itself, and you invoke it by name, usually after work failed for lack of it. The skills never
-start themselves:
+Invoke a [Corpus author](skills/README.md) by name. Each writes one artifact.
+The artifact guides the work. Your project still owns the commands, tests, issue
+tracker, review and delivery rules.
 
-- a spec when one precise sentence cannot govern the work, staged when structural work must
-  preserve behavior;
-- an audit when present behavior, ownership, or risk needs evidence;
-- research when a decision needs evidence it does not yet have;
-- a campaign when one durable goal spans several pull requests.
-
-Corpus does not replace native plan mode, project guidance, issue trackers, PRs, CI, tests, or human
-acceptance. Skills install globally; repository commands, architecture, and policy stay in the
-repository that owns them.
-
-Start with [the method](docs/method.md). Exact shapes live in [formats](docs/formats.md) and terms in
-the [glossary](docs/glossary.md). Decision history lives in the [ADR ledger](docs/adrs/README.md).
+[Method](docs/method.md) · [Artifact formats](docs/formats.md) · [Glossary](docs/glossary.md) · [Decision history](docs/adrs/README.md)
 
 ## Verify
 

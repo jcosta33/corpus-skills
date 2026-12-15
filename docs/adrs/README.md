@@ -223,9 +223,10 @@ Two consequences of that rule govern this ledger:
 | [0189](./0189-four-artifact-authors.md) | Four artifact authors | **New (canon -> skills) - accepted (2026-11-05)** - narrows 0068, 0144, 0151, 0157, and 0186 ; ledger note (2026-11-05): `jcosta33/skills` merged `ask-user` into `settle`, so the universal methods are `bulletproof`, `debloat`, `dissect`, `drill`, `panel`, `revolver`, and `settle` ; narrowed by [0190](./0190-tracker-first-and-shorter-authors.md) ; narrowed by [0191](./0191-author-refinements-and-adoption-residue.md) ; narrowed by [0192](./0192-manual-only-invocation.md) |
 | [0190](./0190-tracker-first-and-shorter-authors.md) | Tracker-first specs and shorter authors | **New (canon -> skills) - accepted (2026-11-05)** - narrows 0189 ; narrowed by [0191](./0191-author-refinements-and-adoption-residue.md) ; narrowed by [0192](./0192-manual-only-invocation.md) |
 | [0191](./0191-author-refinements-and-adoption-residue.md) | Author refinements, adoption residue removed, research records in `docs/research/` | **New (canon -> skills) - accepted (2026-11-05)** - narrows 0189 and 0190 ; narrowed by [0192](./0192-manual-only-invocation.md) |
-| [0192](./0192-manual-only-invocation.md) | Manual-only invocation | **New (canon -> skills) - accepted (2026-11-05)** - narrows 0189, 0190, and 0191 |
+| [0192](./0192-manual-only-invocation.md) | Manual-only invocation | **New (canon -> skills) - accepted (2026-11-05)** - narrows 0189, 0190, and 0191 and is updated by [0195](./0195-native-invocation-controls.md) |
 | [0193](./0193-artifacts-on-the-repository-volume.md) | Artifacts stay on the repository's volume | **New (canon -> skills) - accepted (2026-11-13)** - narrows 0148 |
 | [0194](./0194-corpus-skills-repository.md) | Distribute Corpus through corpus-skills | **Accepted (2026-12-14)** - updates 0188 |
+| [0195](./0195-native-invocation-controls.md) | Native invocation controls | **Accepted (2026-12-15)** - updates 0192 |
 
 ## The new kernel ADRs (0027+), by topic
 
