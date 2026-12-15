@@ -41,7 +41,7 @@
 <text x="510" y="350" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Epic</text>
 <path d="M861 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#ff994d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="510" y="391" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">Which specs belong together?</text>
-<text x="510" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">An epic is a bundle of related specs.</text>
+<text x="510" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Group specs around a shared outcome.</text>
 <path d="M510 440h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="510" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Notifications = mute control + alert filter.”</text>
+<text x="510" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Mute on web, stay muted on mobile.”</text>
 </svg>
