@@ -16,7 +16,7 @@ siblings is broken.
 Only these skills create Corpus artifacts. They write `<root>/.agents/artifacts/<workspace>/<ID>.md` on the repository's volume,
 hand off clickable links with absolute destinations, and close exhausted sets through Delete, Leave,
 or Promote. Universal working methods that create no artifact live in
-[jcosta33/arrangement-skills](https://github.com/jcosta33/arrangement-skills).
+[jcosta33/composition-skills](https://github.com/jcosta33/composition-skills).
 
 ## Edit contract
 

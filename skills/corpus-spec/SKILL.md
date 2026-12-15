@@ -1,10 +1,12 @@
 ---
 name: corpus-spec
-description: Write, revise, or check a verifiable change contract. Use only when the user explicitly asks for a spec, usually after work failed because intent, consequential behavior, or preserved behavior was never pinned down. It covers requirements with acceptance checks, and refactors, migrations, rewrites, upgrades, or schema or performance changes staged with rollback. Never invoke on your own initiative.
+description: Use only when the user explicitly asks for a spec. Never invoke on your own initiative.
 disable-model-invocation: true
 ---
 
 # Corpus Spec
+
+Write, revise, or check a verifiable change contract. Use only when the user explicitly asks for a spec, usually after work failed because intent, consequential behavior, or preserved behavior was never pinned down. It covers requirements with acceptance checks, and refactors, migrations, rewrites, upgrades, or schema or performance changes staged with rollback. Never invoke on your own initiative.
 
 A spec is decided intent under test. Nothing else belongs.
 

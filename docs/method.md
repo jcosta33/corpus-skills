@@ -250,8 +250,8 @@ authority.
 ## Universal methods
 
 Install `debloat`, `dissect`, `drill`, `panel`, `revolver` and `settle` from
-[jcosta33/arrangement-skills](https://github.com/jcosta33/arrangement-skills).
-Install `yousure` from [jcosta33/motif-skills](https://github.com/jcosta33/motif-skills).
+[jcosta33/composition-skills](https://github.com/jcosta33/composition-skills).
+Install `yousure` from [jcosta33/jam-skills](https://github.com/jcosta33/jam-skills).
 
 ## Principles
 

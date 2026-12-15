@@ -78,5 +78,5 @@ Each catalog works independently.
 
 | Catalog | Use | Install |
 | --- | --- | --- |
-| [motif-skills](https://github.com/jcosta33/motif-skills) | Short conversational tasks such as judging a proposal or reporting progress. | `npx skills add jcosta33/motif-skills -g` |
-| [arrangement-skills](https://github.com/jcosta33/arrangement-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/arrangement-skills -g` |
+| [jam-skills](https://github.com/jcosta33/jam-skills) | Short conversational tasks such as judging a proposal or reporting progress. | `npx skills add jcosta33/jam-skills -g` |
+| [composition-skills](https://github.com/jcosta33/composition-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/composition-skills -g` |
