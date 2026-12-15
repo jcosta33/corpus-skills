@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" width="960" height="526" role="img" aria-labelledby="title description">
   <title id="title">Corpus · Pick the document you need</title>
-  <desc id="description">An audit records observed behavior, research weighs alternatives, a spec gives a verifiable requirement and a campaign maps work across pull requests.</desc>
+  <desc id="description">An audit records observed behavior, research weighs alternatives, a spec gives a verifiable requirement and an epic maps work across pull requests.</desc>
   <style>
     text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #eaeaea; text-anchor: middle }
     .label { font-size: 18px; font-weight: 700; letter-spacing: 2px }
@@ -16,32 +16,32 @@
     <text x="925" y="48" style="text-anchor:end;fill:#c8c0b9">MARKDOWN</text>
   </g>
 <path d="M34 78H926" stroke="#39332e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<rect x="34" y="106" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
-<text x="56" y="145" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Audit</text>
-<path d="M407 125h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="34" y="106" width="438" height="187" rx="8" fill="#1b1d1c" stroke="#476166"/>
+<text x="56" y="145" style="text-anchor:start;fill:#7fb8c4" font-size="26" font-weight="600">Audit</text>
+<path d="M407 125h39m-39 8h31m-31 8h39m-39 8h22" stroke="#7fb8c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="56" y="186" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">What happens today?</text>
 <text x="56" y="216" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Trace the code and cite the evidence.</text>
 <path d="M56 235h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="56" y="270" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Back restarts the song after 3s.”</text>
-<rect x="488" y="106" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
-<text x="510" y="145" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Research</text>
-<path d="M861 125h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="56" y="270" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Replies trigger email and push alerts.”</text>
+<rect x="488" y="106" width="438" height="187" rx="8" fill="#1d1b1c" stroke="#5b5366"/>
+<text x="510" y="145" style="text-anchor:start;fill:#a89bc4" font-size="26" font-weight="600">Research</text>
+<path d="M861 125h39m-39 8h31m-31 8h39m-39 8h22" stroke="#a89bc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="510" y="186" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">Which option fits?</text>
 <text x="510" y="216" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Compare options against constraints.</text>
 <path d="M510 235h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="510" y="270" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“A tap is quick. Scrubbing is precise.”</text>
-<rect x="34" y="311" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
-<text x="56" y="350" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Spec</text>
-<path d="M407 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="510" y="270" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Timed mutes restore alerts sooner.”</text>
+<rect x="34" y="311" width="438" height="187" rx="8" fill="#1a1d19" stroke="#466155"/>
+<text x="56" y="350" style="text-anchor:start;fill:#7db8a0" font-size="26" font-weight="600">Spec</text>
+<path d="M407 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#7db8a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="56" y="391" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">What must be true?</text>
 <text x="56" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Pair requirements with a way to test.</text>
 <path d="M56 440h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="56" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Rewind 10s from 0:06. Expect 0:00.”</text>
-<rect x="488" y="311" width="438" height="187" rx="8" fill="#13110f" stroke="#39332e"/>
-<text x="510" y="350" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Campaign</text>
-<path d="M861 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#cb8555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="56" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Replies stay visible without alerts.”</text>
+<rect x="488" y="311" width="438" height="187" rx="8" fill="#241b13" stroke="#84522d"/>
+<text x="510" y="350" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Epic</text>
+<path d="M861 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#ff994d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="510" y="391" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">How do we ship this across PRs?</text>
 <text x="510" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Map owners, dependencies and proof.</text>
 <path d="M510 440h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="510" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Land seeking before wiring the UI.”</text>
+<text x="510" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Ship the filter before the mute button.”</text>
 </svg>

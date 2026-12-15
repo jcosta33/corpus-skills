@@ -3,14 +3,14 @@
 | Term | Meaning |
 | --- | --- |
 | **Intent** | What the change must make true. At minimum weight, one inline sentence. |
-| **Scaffold** | Structure pulled in only when work earns it: a spec, an audit, research, or a campaign. |
+| **Scaffold** | Structure pulled in only when work earns it: a spec, an audit, research, or an epic. |
 | **Spec** | Working structured intent: intent and verifiable requirements, plus only the optional sections that carry information. |
 | **Requirement / AC** | One condition, one observable obligation with exactly one binding word, and one verification method, under a stable spec-local ID. |
 | **Baseline, waves, cutover** | The spec sections for structural change: proven current state, ordered green steps with rollback points, and the switch-over conditions. |
 | **Audit** | An evidence-backed map of present state, optionally graded for risk; no prescriptions. |
 | **Research** | Evidence for one decision-informing question; no decision. |
-| **Campaign** | A restartable multi-pull-request goal contract. Mutable progress stays in one project-native ledger. |
-| **Ledger** | The project-native issue, epic, or equivalent that owns a campaign's work items and status. |
+| **Epic** | A restartable multi-pull-request goal contract. Mutable progress stays in one project-native ledger. |
+| **Ledger** | The project tracker record that owns the epic’s work items and status. |
 | **Worktree lane** | One worktree with one active branch and one implementation owner. |
 | **Control strength** | Advisory, deterministic local, or isolated authority: how strongly a delivery rule actually binds. |
 | **Independent review** | A non-implementer judges the result on the native pull request. No Corpus review file. |

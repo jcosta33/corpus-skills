@@ -41,7 +41,7 @@ The signals below tell the human which artifact to invoke once one is needed.
 | structural work must preserve behavior across stages | `corpus-spec` with Baseline, Waves, and Cutover |
 | present behavior, ownership, or risk is unclear | `corpus-audit` |
 | a decision needs evidence it does not have | `corpus-research` |
-| one durable goal spans several pull requests | `corpus-campaign` |
+| one durable goal spans several pull requests | `corpus-epic` |
 | risk exceeds implementer inspection | native independent review |
 | several risk surfaces need breadth | Revolver |
 | behavior is defective or consequential | an executable oracle |

@@ -1,14 +1,14 @@
 ---
-name: corpus-campaign
+name: corpus-epic
 description: Plan a goal across multiple pull requests.
 disable-model-invocation: true
 ---
 
-# Corpus Campaign
+# Corpus Epic
 
 Write or revise a goal that spans several pull requests and can resume across sessions.
 Show dependencies, separate work so changes do not overlap, track progress in the project
-and name who can authorize delivery. Leave single-PR tasks outside the campaign.
+and name who can authorize delivery. Leave single-PR tasks outside the epic.
 
 Snapshots rot. Goals survive.
 
@@ -23,12 +23,12 @@ constraints. The working session's own output must be able to demonstrate it, an
 native goal condition of 4,000 characters. Belief that the work is probably done never meets it.
 
 Pick one project-native issue, epic, or equivalent ledger. It owns work items, dependencies,
-assignments, pull requests, and status. The campaign points to it and never copies its mutable
+assignments, pull requests, and status. The epic document points to it and never copies its mutable
 state. Keep the ledger self-contained: no transient artifact names, paths, or links.
 
 ### Authority
 
-For each operation the campaign uses (lane allocation, dispatch, verification, heavyweight
+For each operation the epic requires (lane allocation, dispatch, verification, heavyweight
 execution, publication, review, merge, cleanup), record the owner, strength, mechanism, and failure
 behavior in the ledger. Project rules govern how each runs.
 
@@ -53,15 +53,21 @@ unknown scope, and overlapping files. Review the whole design before dispatching
 and review the combined result after they merge; per-stream review misses cross-stream defects.
 
 Humans own intent, material decisions, waivers, irreversible authority, and acceptance. They may
-delegate execution to a named orchestrator or project mechanism. Keep the campaign `draft` until
+delegate execution to a named orchestrator or project mechanism. Keep the epic `draft` until
 every blocking choice is resolved.
 
 ## Shape
 
+For a new epic, use the template below. When resuming or revising an existing
+document whose `type` is `campaign`, treat it as an epic. Keep its original type,
+`CAMPAIGN-` ID, path, ledger, links and sidecars. Continue in place without
+creating a duplicate. Check both ID prefixes before starting a new document
+for the same goal.
+
 ```yaml
 ---
-type: campaign
-id: CAMPAIGN-{{slug}}
+type: epic
+id: EPIC-{{slug}}
 status: draft
 ledger: {{project-native-url}}
 sources:
@@ -73,7 +79,7 @@ Write each of these sections exactly once: `## Objective`, `## Completion contra
 `## Authorities`, `## Operating loop`, and `## Stops`. Add `## Constraints`, `## Non-goals`, or
 `## Workstreams` only when they carry information. Workstreams may name stable ledger IDs only.
 
-The operating loop runs on every pickup: read the campaign and every authority; reconcile
+The operating loop runs on every pickup: read the epic and every authority; reconcile
 repository, ledger, pull-request, worktree, and verification state from live evidence, repairing
 ledger drift before trusting its status; take the highest-priority dependency-ready work that fits
 capacity through the project's implementation, verification, review, and merge gates; record
@@ -81,7 +87,7 @@ progress in the ledger; repeat until the completion contract passes or a named h
 blocks progress.
 
 Keep checkboxes, counts, SHAs, lane occupancy, pull-request snapshots, and session diaries out of the
-campaign. Use `status: ready` only when every authority is reachable from the execution environment
+epic. Use `status: ready` only when every authority is reachable from the execution environment
 and every operation names an owner, strength, mechanism, and failure behavior.
 
 ## Artifact

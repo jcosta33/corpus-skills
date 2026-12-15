@@ -71,7 +71,7 @@ is indexed in [the research records](../docs/research/README.md).
   should be instead of what is." Practitioner framework.
   <https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/bmad-deep-recon/references/codebase.md>
 
-## Campaign Coordination
+## Epic Coordination
 
 - **Follow a goal, OpenAI.** Defines a durable coding goal by one objective, a verifiable stopping
   condition, source pointers, progress proof, checkpoints, and compact status. Warns against loose

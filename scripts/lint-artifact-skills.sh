@@ -10,7 +10,7 @@ ROOT=$(CDPATH= cd -- "$ROOT" && pwd)
 test -d "$ROOT/skills" || { echo "artifact-author catalog not found: $ROOT/skills" >&2; exit 1; }
 
 expected='corpus-audit
-corpus-campaign
+corpus-epic
 corpus-research
 corpus-spec'
 
@@ -281,7 +281,7 @@ for document in "$ROOT/skills/README.md" "$ROOT/skills/sources.md"; do
   done
 done
 
-writer_types='corpus-spec:spec:SPEC- corpus-audit:audit:AUDIT- corpus-research:research:RESEARCH- corpus-campaign:campaign:CAMPAIGN-'
+writer_types='corpus-spec:spec:SPEC- corpus-audit:audit:AUDIT- corpus-research:research:RESEARCH- corpus-epic:epic:EPIC-'
 for pair in $writer_types; do
   writer=${pair%%:*}
   declaration=${pair#*:}
@@ -297,4 +297,10 @@ for pair in $writer_types; do
   }
 done
 
+# The current writer still handles documents created under the old type.
+for source in "$ROOT/skills/corpus-epic/SKILL.md" "$ROOT/docs/formats.md"; do
+  grep -Fq '`campaign`' "$source" && grep -Fq '`CAMPAIGN-`' "$source" || {
+    echo "missing legacy epic guidance: $source" >&2; exit 1
+  }
+done
 echo "lint-artifact-skills: OK"

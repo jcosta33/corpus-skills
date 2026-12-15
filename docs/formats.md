@@ -9,7 +9,11 @@ on the repository's volume ([method](method.md#where-artifacts-live)).
 | `spec` | `corpus-spec` | intent and verifiable requirements, optionally staged | `SPEC-` |
 | `audit` | `corpus-audit` | an evidenced map of present state, optionally graded for risk | `AUDIT-` |
 | `research` | `corpus-research` | evidence for one decision-informing question | `RESEARCH-` |
-| `campaign` | `corpus-campaign` | one restartable multi-pull-request goal | `CAMPAIGN-` |
+| `epic` | `corpus-epic` | one restartable multi-pull-request goal | `EPIC-` |
+
+Existing documents whose `type` is `campaign` remain valid as epics. Read and revise them
+in place with `corpus-epic`. Preserve the original type, `CAMPAIGN-` ID, path, ledger,
+links and sidecars. Use `type: epic` and an `EPIC-` ID for new documents only.
 
 No other `type:` value is a Corpus artifact. Evidence receipts and run notes are untyped sidecars.
 Sidecars live beside their governing artifact, link from it, and travel through handoff and close
@@ -103,12 +107,14 @@ supporting passage, one outcome (`Verified`, `Disputed`, `Unverified`, or `Overt
 relevance. A disputed finding shows each figure with its source and never an average. The recommendation cites
 finding IDs and never makes the decision.
 
-## Campaign
+<a id="campaign"></a>
+
+## Epic
 
 ```yaml
 ---
-type: campaign
-id: CAMPAIGN-checkout-modernization
+type: epic
+id: EPIC-checkout-modernization
 status: draft
 ledger: https://github.com/example/shop/issues/123
 sources:
@@ -125,18 +131,18 @@ constraints. The working session's own output can demonstrate it, and it fits a 
 condition of 4,000 characters.
 
 One project-native ledger owns work items, dependencies, assignments, pull requests, and status. The
-campaign points to it and contains no task-list checkboxes, counts, SHAs, or snapshots. `status:
+epic points to it and contains no task-list checkboxes, counts, SHAs, or snapshots. `status:
 ready` means every authority is reachable and every intended operation names an owner, an honest
 control strength (advisory, deterministic local, or isolated authority), a mechanism, and failure
 behavior. A named stop may guard a later unavailable transition without blocking independent work.
 
 Parallel streams get a whole-design review before dispatch and a combined review after merge.
 
-Every pickup rereads the campaign and its authorities, reconciles live state, repairs ledger drift,
+Every pickup rereads the epic and its authorities, reconciles live state, repairs ledger drift,
 selects the highest-priority dependency-ready work, runs project gates, records durable progress,
 and repeats until the completion contract passes or a named human decision blocks work. Local
-`ledger` and `sources` references resolve relative to the campaign; use durable URLs when the goal
-runs where those files are unavailable. The campaign never grants merge, cleanup, credential, or
+`ledger` and `sources` references resolve relative to the epic; use durable URLs when the goal
+runs where those files are unavailable. The epic never grants merge, cleanup, credential, or
 resource authority.
 
 ## Evidence receipt

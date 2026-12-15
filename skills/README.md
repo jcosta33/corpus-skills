@@ -11,7 +11,7 @@ siblings is broken.
 | [`corpus-spec`](./corpus-spec/SKILL.md) | intent and verifiable requirements, optionally staged |
 | [`corpus-audit`](./corpus-audit/SKILL.md) | evidenced map of present state, optionally graded for risk |
 | [`corpus-research`](./corpus-research/SKILL.md) | decision-informing evidence |
-| [`corpus-campaign`](./corpus-campaign/SKILL.md) | restartable multi-pull-request goal |
+| [`corpus-epic`](./corpus-epic/SKILL.md) | restartable multi-pull-request goal |
 
 Only these skills create Corpus artifacts. They write `<root>/.agents/artifacts/<workspace>/<ID>.md` on the repository's volume,
 hand off clickable links with absolute destinations, and close exhausted sets through Delete, Leave,

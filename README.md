@@ -4,16 +4,19 @@ Corpus gives the next person or agent a Markdown document they can work
 from. Choose the question that needs a lasting answer. A single artifact
 may be enough.
 
-![An audit records how playback works today. Research compares gestures. A spec pins down rewind behavior. A campaign names who ships each part and in what order.](docs/overview.svg)
+![An audit identifies which alerts fire. Research weighs muting options. A spec defines behavior. An epic maps the work across PRs.](docs/overview.svg)
 
 ## Choose an artifact
 
 | What needs to survive the conversation? | Ask for… |
 | --- | --- |
-| The facts behind a bug report | [`$corpus-audit`](skills/corpus-audit/SKILL.md) Trace what the Back button does today. Cite the code and tests for each case. |
-| The reasoning behind a choice | [`$corpus-research`](skills/corpus-research/SKILL.md) Compare a fixed rewind interval with scrubbing. Identify what evidence would change the choice. |
-| Agreement on the intended behavior | [`$corpus-spec`](skills/corpus-spec/SKILL.md) Define rewind at the start of a song and give a test for each boundary. |
-| A way to resume work across PRs | [`$corpus-campaign`](skills/corpus-campaign/SKILL.md) Map the engine and player changes, who owns each, and how to verify them together. |
+| The facts behind a bug report | [`/corpus-audit`](skills/corpus-audit/SKILL.md) Trace which alerts a reply sends. Cite the code and tests for each case. |
+| The reasoning behind a choice | [`/corpus-research`](skills/corpus-research/SKILL.md) Compare temporary and indefinite muting. Identify what evidence would change the choice. |
+| Agreement on intended behavior | [`/corpus-spec`](skills/corpus-spec/SKILL.md) Define which alerts a muted thread can send and how to verify each case. |
+| A way to resume work across PRs | [`/corpus-epic`](skills/corpus-epic/SKILL.md) Map the mute control and alert filter, who owns each and how to verify them together. |
+
+New epics use `EPIC-` IDs. Use `/corpus-epic` to continue an existing
+`CAMPAIGN-` document in place. Its ID, path and links stay valid.
 
 ## Install
 
@@ -26,18 +29,18 @@ npx skills add jcosta33/corpus-skills --skill corpus-spec -g
 
 ## When a sentence is enough
 
-> Correct the spelling of “Rewind” and verify it in the player.
+> Correct the spelling of “Mute” in the thread menu and verify the label.
 
 Keep a change like this in the conversation or PR. Record the result and have
 someone independent review the final change and evidence. A boundary condition
 that multiple implementations must agree on can justify a spec.
 
 ```markdown
-### AC-001 - Rewind stops at the beginning of the current song
-- When a listener rewinds ten seconds from 0:06, playback MUST resume at 0:00
-  in the same song.
-- Verify by playing the second song in a queue, rewinding at 0:06 and
-  checking the song ID, playback position and queue order.
+### AC-001 - Muting a thread silences ordinary replies for one member
+- When one member mutes a thread, an ordinary reply MUST leave the thread
+  visible without alerting that member.
+- Verify with two subscribers. Mute the thread for one of them, post a reply
+  from a third account and check that only the unmuted subscriber gets an alert.
 ```
 
 Artifacts live outside the repository but on its volume, at
