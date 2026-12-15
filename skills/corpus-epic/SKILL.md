@@ -1,16 +1,14 @@
 ---
 name: corpus-epic
-description: Plan a goal across multiple pull requests.
+description: Bundle related specs into an epic.
 disable-model-invocation: true
 ---
 
 # Corpus Epic
 
-Write or revise a goal that spans several pull requests and can resume across sessions.
-Show dependencies, separate work so changes do not overlap, track progress in the project
-and name who can authorize delivery. Leave single-PR tasks outside the epic.
-
-Snapshots rot. Goals survive.
+An epic is a bundle of related specs. Link the specs in `sources` using relative
+paths or tracker URLs. Explain what they achieve together and how to verify it.
+Keep each spec’s requirements in that spec.
 
 ## Method
 
@@ -61,8 +59,8 @@ every blocking choice is resolved.
 For a new epic, use the template below. When resuming or revising an existing
 document whose `type` is `campaign`, treat it as an epic. Keep its original type,
 `CAMPAIGN-` ID, path, ledger, links and sidecars. Continue in place without
-creating a duplicate. Check both ID prefixes before starting a new document
-for the same goal.
+creating a duplicate. Keep existing sources even when they predate spec links.
+Check both ID prefixes before starting a new document for the same goal.
 
 ```yaml
 ---
@@ -71,7 +69,8 @@ id: EPIC-{{slug}}
 status: draft
 ledger: {{project-native-url}}
 sources:
-  - {{governing-artifact-or-url}}
+  - {{first-spec-path-or-url}}
+  - {{related-spec-path-or-url}}
 ---
 ```
 

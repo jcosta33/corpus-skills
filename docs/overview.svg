@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" width="960" height="526" role="img" aria-labelledby="title description">
   <title id="title">Corpus · Pick the document you need</title>
-  <desc id="description">An audit records observed behavior, research weighs alternatives, a spec gives a verifiable requirement and an epic maps work across pull requests.</desc>
+  <desc id="description">An audit records observed behavior, research weighs alternatives, a spec gives a verifiable requirement and an epic bundles related specs.</desc>
   <style>
     text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #eaeaea; text-anchor: middle }
     .label { font-size: 18px; font-weight: 700; letter-spacing: 2px }
@@ -40,8 +40,8 @@
 <rect x="488" y="311" width="438" height="187" rx="8" fill="#241b13" stroke="#84522d"/>
 <text x="510" y="350" style="text-anchor:start;fill:#ff994d" font-size="26" font-weight="600">Epic</text>
 <path d="M861 330h39m-39 8h31m-31 8h39m-39 8h22" stroke="#ff994d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="510" y="391" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">How do we ship this across PRs?</text>
-<text x="510" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">Map owners, dependencies and proof.</text>
+<text x="510" y="391" style="text-anchor:start;fill:#eaeaea" font-size="23" font-weight="600">Which specs belong together?</text>
+<text x="510" y="421" style="text-anchor:start;fill:#c8c0b9" font-size="20" font-weight="400">An epic is a bundle of related specs.</text>
 <path d="M510 440h394" stroke="#39332e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="510" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Ship the filter before the mute button.”</text>
+<text x="510" y="475" style="text-anchor:start;fill:#eaeaea" font-size="20" font-weight="400">“Notifications = mute control + alert filter.”</text>
 </svg>

@@ -9,7 +9,7 @@
 | **Baseline, waves, cutover** | The spec sections for structural change: proven current state, ordered green steps with rollback points, and the switch-over conditions. |
 | **Audit** | An evidence-backed map of present state, optionally graded for risk; no prescriptions. |
 | **Research** | Evidence for one decision-informing question; no decision. |
-| **Epic** | A restartable multi-pull-request goal contract. Mutable progress stays in one project-native ledger. |
+| **Epic** | A bundle of related specs. |
 | **Ledger** | The project tracker record that owns the epic’s work items and status. |
 | **Worktree lane** | One worktree with one active branch and one implementation owner. |
 | **Control strength** | Advisory, deterministic local, or isolated authority: how strongly a delivery rule actually binds. |

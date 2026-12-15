@@ -4,7 +4,7 @@ Corpus gives the next person or agent a Markdown document they can work
 from. Choose the question that needs a lasting answer. A single artifact
 may be enough.
 
-![An audit identifies which alerts fire. Research weighs muting options. A spec defines behavior. An epic maps the work across PRs.](docs/overview.svg)
+![An audit identifies which alerts fire. Research weighs muting options. A spec defines behavior. An epic bundles related specs.](docs/overview.svg)
 
 ## Choose an artifact
 
@@ -13,7 +13,7 @@ may be enough.
 | The facts behind a bug report | [`/corpus-audit`](skills/corpus-audit/SKILL.md) Trace which alerts a reply sends. Cite the code and tests for each case. |
 | The reasoning behind a choice | [`/corpus-research`](skills/corpus-research/SKILL.md) Compare temporary and indefinite muting. Identify what evidence would change the choice. |
 | Agreement on intended behavior | [`/corpus-spec`](skills/corpus-spec/SKILL.md) Define which alerts a muted thread can send and how to verify each case. |
-| A way to resume work across PRs | [`/corpus-epic`](skills/corpus-epic/SKILL.md) Map the mute control and alert filter, who owns each and how to verify them together. |
+| A bundle of related specs | [`/corpus-epic`](skills/corpus-epic/SKILL.md) Group the mute control and alert filter specs into a Notifications epic. |
 
 New epics use `EPIC-` IDs. Use `/corpus-epic` to continue an existing
 `CAMPAIGN-` document in place. Its ID, path and links stay valid.

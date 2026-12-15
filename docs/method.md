@@ -11,8 +11,8 @@ human acceptance, and it writes no review file.
 ## Invocation
 
 Corpus skills never start themselves. The human invokes one by name, usually in response to a
-failure: work that went wrong or stalled because intent, present state, evidence, or a multi-pull-
-request thread was missing. A skill is a repair, not a precaution, and an agent never invokes one
+failure: work that went wrong or stalled because intent, present state, evidence, or the connection
+between related specs was missing. A skill is a repair, not a precaution, and an agent never invokes one
 on its own initiative.
 
 Control strength differs by harness:
@@ -41,7 +41,7 @@ The signals below tell the human which artifact to invoke once one is needed.
 | structural work must preserve behavior across stages | `corpus-spec` with Baseline, Waves, and Cutover |
 | present behavior, ownership, or risk is unclear | `corpus-audit` |
 | a decision needs evidence it does not have | `corpus-research` |
-| one durable goal spans several pull requests | `corpus-epic` |
+| related specs belong together | `corpus-epic` |
 | risk exceeds implementer inspection | native independent review |
 | several risk surfaces need breadth | Revolver |
 | behavior is defective or consequential | an executable oracle |

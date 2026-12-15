@@ -9,7 +9,7 @@ on the repository's volume ([method](method.md#where-artifacts-live)).
 | `spec` | `corpus-spec` | intent and verifiable requirements, optionally staged | `SPEC-` |
 | `audit` | `corpus-audit` | an evidenced map of present state, optionally graded for risk | `AUDIT-` |
 | `research` | `corpus-research` | evidence for one decision-informing question | `RESEARCH-` |
-| `epic` | `corpus-epic` | one restartable multi-pull-request goal | `EPIC-` |
+| `epic` | `corpus-epic` | a bundle of related specs | `EPIC-` |
 
 Existing documents whose `type` is `campaign` remain valid as epics. Read and revise them
 in place with `corpus-epic`. Preserve the original type, `CAMPAIGN-` ID, path, ledger,
@@ -111,14 +111,18 @@ finding IDs and never makes the decision.
 
 ## Epic
 
+An epic is a bundle of related specs. Link the specs in `sources` using relative
+paths or tracker URLs. The objective explains how they fit together.
+
 ```yaml
 ---
 type: epic
-id: EPIC-checkout-modernization
+id: EPIC-notifications
 status: draft
-ledger: https://github.com/example/shop/issues/123
+ledger: https://github.com/example/workspace/issues/123
 sources:
-  - https://github.com/example/shop/issues/120
+  - SPEC-mute-control.md
+  - SPEC-alert-filter.md
 ---
 ```
 
