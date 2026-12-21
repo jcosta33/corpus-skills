@@ -32,7 +32,7 @@ npx skills add jcosta33/corpus-skills --skill corpus-spec -g
 > Correct the spelling of “Mute” in the thread menu and verify the label.
 
 Keep a change like this in the conversation or PR. Record the result and have
-someone independent review the final change and evidence. A boundary condition
+someone else independently review the final change and evidence. A boundary condition
 that multiple implementations must agree on can justify a spec.
 
 ```markdown

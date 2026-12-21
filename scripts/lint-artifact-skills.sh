@@ -173,7 +173,7 @@ expected_catalog_rows=$(printf '%s\n' "$expected" | awk '{ print $0 ":" $0 }')
 catalog_rows=$(sed -nE 's#^\| \[`([^`]+)`\]\(\./([^/]+)/SKILL\.md\).*$#\1:\2#p' "$ROOT/skills/README.md" | sort)
 test "$catalog_rows" = "$expected_catalog_rows" || { echo "catalog label and target drift" >&2; exit 1; }
 
-if find "$ROOT/skills" -type f ! -name '*.md' ! -path "$ROOT/skills/*/agents/openai.yaml" | grep -q .; then
+if find "$ROOT/skills" -type f ! -name '*.md' ! -path "$ROOT/skills/*/agents/openai.yaml" ! -path "$ROOT/skills/*/LICENSE" | grep -q .; then
   echo "skill payload contains a non-Markdown file" >&2; exit 1
 fi
 codex_policy='policy:
@@ -196,6 +196,7 @@ for file in "$ROOT"/skills/*/SKILL.md; do
   test -f "$folder/agents/openai.yaml" && test "$(cat "$folder/agents/openai.yaml")" = "$codex_policy" || {
     echo "Codex manual-only policy missing or altered: $name/agents/openai.yaml" >&2; exit 1
   }
+  cmp -s "$ROOT/LICENSE" "$folder/LICENSE" || { echo "license missing or altered: $name/LICENSE" >&2; exit 1; }
   lines=$(wc -l < "$file" | tr -d '[:space:]')
   if [ "$lines" -gt 500 ]; then echo "skill body exceeds 500 lines: $name" >&2; exit 1; fi
 
@@ -205,7 +206,7 @@ for file in "$ROOT"/skills/*/SKILL.md; do
   find "$folder" -mindepth 1 -type f -print | while IFS= read -r path; do
     relative=${path#"$folder"/}
     case "$relative" in
-      SKILL.md|agents/openai.yaml) ;;
+      SKILL.md|LICENSE|agents/openai.yaml) ;;
       *) echo "unexpected skill payload file: $path" >&2; exit 1 ;;
     esac
   done

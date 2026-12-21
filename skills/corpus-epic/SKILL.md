@@ -12,47 +12,21 @@ Keep each spec’s requirements in that spec.
 
 ## Method
 
-Read project governance, governing requirements, dependency state, delivery commands, branch
-protection, release constraints, worktrees, and the live tracker. Lock one objective. Reject
-unrelated backlog.
+Write the document only. Assigning, running, reviewing and merging the work belongs to the project.
 
-Write the completion contract as one end state, verified by named evidence, while preserving named
-constraints. The working session's own output must be able to demonstrate it, and it must fit a
-native goal condition of 4,000 characters. Belief that the work is probably done never meets it.
-
-Pick one project-native issue, epic, or equivalent ledger. It owns work items, dependencies,
-assignments, pull requests, and status. The epic document points to it and never copies its mutable
-state. Keep the ledger self-contained: no transient artifact names, paths, or links.
-
-### Authority
-
-For each operation the epic requires (lane allocation, dispatch, verification, heavyweight
-execution, publication, review, merge, cleanup), record the owner, strength, mechanism, and failure
-behavior in the ledger. Project rules govern how each runs.
-
-- **Advisory:** instructions coordinate willing agents. Claim no rejection.
-- **Deterministic local:** a project command rejects an invalid transition.
-- **Isolated authority:** workers cannot reach the protected state, resource, or credential.
-
-A claim that a worker cannot bypass a boundary requires isolation. Missing authority blocks only the
-operations that depend on it; independent work continues. A trusted owner may bootstrap a missing
-control while its guarded transition stays blocked.
-
-Whatever the project rules say, three bans hold:
-
-- Never seize an active or unknown lane, and force-clean nothing. Classify every worktree by path,
-  branch, owner, and state first.
-- The orchestrator coordinates and verifies; it never takes over another owner's branch. No owner
-  accepts its own work, and a distinct reviewer validates each repair.
-- Bind each merge to the expected head. Drift resets the affected checks and review.
-
-Dispatch only dependency-ready, write-disjoint work. Sequence shared contracts, generated surfaces,
-unknown scope, and overlapping files. Review the whole design before dispatching parallel streams,
-and review the combined result after they merge; per-stream review misses cross-stream defects.
-
-Humans own intent, material decisions, waivers, irreversible authority, and acceptance. They may
-delegate execution to a named orchestrator or project mechanism. Keep the epic `draft` until
-every blocking choice is resolved.
+1. Read project governance, the related specs, their dependencies, and the live tracker. Lock one
+   objective. Leave out unrelated backlog.
+2. Write the completion contract as one end state, verified by named evidence, while preserving named
+   constraints. A reader must be able to demonstrate it. Keep it under 4,000 characters, so it fits a
+   native goal condition. Belief that the work is probably done never meets it.
+3. Name one project-native issue, epic, or equivalent ledger. It owns work items, dependencies,
+   assignments, pull requests, and status. The document points to it and never copies its mutable
+   state.
+4. Describe how the specs depend on each other: shared contracts, required order, and overlaps.
+5. Record who holds each decision or approval the epic needs, with the project rule that says so.
+   Describe existing authority. Never create or grant it.
+6. Keep the epic `draft` until every blocking choice is resolved. Humans own intent, material
+   decisions, waivers, and acceptance.
 
 ## Shape
 
@@ -75,19 +49,14 @@ sources:
 ```
 
 Write each of these sections exactly once: `## Objective`, `## Completion contract`,
-`## Authorities`, `## Operating loop`, and `## Stops`. Add `## Constraints`, `## Non-goals`, or
-`## Workstreams` only when they carry information. Workstreams may name stable ledger IDs only.
+`## Authorities`, and `## Stops` (conditions that need a named human decision). Add `## Dependencies`,
+`## Constraints`, `## Non-goals`, or `## Workstreams` only when they carry information. Workstreams
+may name stable ledger IDs only. When revising a document that already has `## Operating loop`, keep
+that section.
 
-The operating loop runs on every pickup: read the epic and every authority; reconcile
-repository, ledger, pull-request, worktree, and verification state from live evidence, repairing
-ledger drift before trusting its status; take the highest-priority dependency-ready work that fits
-capacity through the project's implementation, verification, review, and merge gates; record
-progress in the ledger; repeat until the completion contract passes or a named human decision
-blocks progress.
-
-Keep checkboxes, counts, SHAs, lane occupancy, pull-request snapshots, and session diaries out of the
-epic. Use `status: ready` only when every authority is reachable from the execution environment
-and every operation names an owner, strength, mechanism, and failure behavior.
+Keep checkboxes, counts, SHAs, assignments, pull-request snapshots, and session diaries out of the
+epic. Use `status: ready` only when no blocking choice is open, every source resolves, and every
+authority names its owner and governing rule.
 
 ## Artifact
 

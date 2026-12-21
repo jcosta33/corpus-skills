@@ -20,8 +20,9 @@ or Promote. Universal working methods that create no artifact live in
 
 ## Edit contract
 
-- Keep each skill complete in `skills/<name>/SKILL.md`. Ship no appendix payloads. The one other
-  file is `skills/<name>/agents/openai.yaml`, exactly:
+- Keep each skill complete in `skills/<name>/SKILL.md`. Ship no appendix payloads. The other
+  files are a byte-identical copy of the root `LICENSE` and `skills/<name>/agents/openai.yaml`,
+  exactly:
 
   ```yaml
   policy:
@@ -40,6 +41,7 @@ or Promote. Universal working methods that create no artifact live in
   body; credit sources in [`sources.md`](./sources.md) or the ADR ledger.
 - Use untitled inline Markdown links with simple destinations. Reference-style, angle-wrapped,
   fragmented, and nested-parenthesis destinations are rejected.
+- Write documentation only. Leave assigning, running, reviewing and merging work to the project.
 - Own exactly one artifact type and ID prefix. Keep the declared shape aligned with
   [formats](../docs/formats.md).
 - Every author carries the full placement, handoff, and close contract:

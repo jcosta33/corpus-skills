@@ -227,7 +227,8 @@ Two consequences of that rule govern this ledger:
 | [0193](./0193-artifacts-on-the-repository-volume.md) | Artifacts stay on the repository's volume | **New (canon -> skills) - accepted (2026-11-13)** - narrows 0148 |
 | [0194](./0194-corpus-skills-repository.md) | Distribute Corpus through corpus-skills | **Accepted (2026-12-14)** - updates 0188 |
 | [0195](./0195-native-invocation-controls.md) | Native invocation controls | **Accepted (2026-12-15)** - updates 0192 |
-| [0196](./0196-epic-artifacts.md) | Epic artifacts | **Accepted (2026-12-15)** - updates 0189 |
+| [0196](./0196-epic-artifacts.md) | Epic artifacts | **Accepted (2026-12-15)** - updates 0189 ; updated by [0197](./0197-corpus-skills-write-documentation-only.md) |
+| [0197](./0197-corpus-skills-write-documentation-only.md) | Corpus skills write documentation only | **Accepted (2026-12-21)** - updates 0189 and 0196 |
 
 ## The new kernel ADRs (0027+), by topic
 

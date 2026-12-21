@@ -91,7 +91,8 @@ request.
 - The author defines intent and decomposition.
 - The implementer changes code without changing requirements.
 - An independent reviewer assesses the result without editing the target.
-- The orchestrator dispatches work and applies supported fixes.
+- An orchestrator, when there is one, assigns work and resolves conflicts. It writes no code; the
+  implementer applies fixes.
 - The human owns material decisions and acceptance.
 
 The author may review only when they did not implement. The implementer cannot accept their own
@@ -128,13 +129,15 @@ requirement excuses.
 For breadth, run several fresh reviewers, each with one stance: a bounded question derived from the
 spec, diff, trust boundaries, data flow, failure modes, or verification gaps, with refuting evidence
 it can find. Give each reviewer the target, the spec by absolute path, verification output as an
-index, read-only permissions, and a return contract of evidenced findings or none. Revolver runs this
-rotation. Different model names are not a control; judge surfaced defects and rerun evidence.
+index, read-only permissions, and a return contract of evidenced findings or none. Different model names are not a control; judge surfaced defects and rerun evidence.
 
-Publish only deduplicated, supported, actionable findings, one terse paragraph each: defect,
-consequence, required outcome. Keep quiet stances, refutations, and reviewer identity out of the
-pull request. The implementation owner replies with the fixing commit and decisive proof.
-Reviewers never decide acceptance.
+Return stance findings to the implementation owner. Finish that cycle before publication when the
+work will be published. Never post stance findings as the project's own review, and never let that
+review replace the cycle. Revolver runs this rotation.
+
+The project's own reviewer publishes only deduplicated, supported, actionable findings, one terse
+paragraph each: defect, consequence, required outcome. The implementation owner replies with the
+fixing commit and decisive proof. Reviewers never decide acceptance.
 
 The human then selects **Accept** (every in-scope requirement supported, no blocker), **Request
 changes**, **Defer**, or **Accept with named risk** (the owner deliberately accepts a remaining

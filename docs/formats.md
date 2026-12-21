@@ -126,28 +126,23 @@ sources:
 ---
 ```
 
-Required, each exactly once: `## Objective`, `## Completion contract`, `## Authorities`,
-`## Operating loop`, and `## Stops`. Optional: `## Constraints`, `## Non-goals`, `## Workstreams`
-(stable ledger IDs only).
+Required, each exactly once: `## Objective`, `## Completion contract`, `## Authorities`, and
+`## Stops`. Optional: `## Dependencies`, `## Constraints`, `## Non-goals`, `## Workstreams` (stable
+ledger IDs only). Documents that already have `## Operating loop` remain valid and keep it.
 
 The completion contract is one end state, verified by named evidence, while preserving named
-constraints. The working session's own output can demonstrate it, and it fits a native goal
-condition of 4,000 characters.
+constraints. A reader can demonstrate it, and it fits a native goal condition of 4,000 characters.
 
 One project-native ledger owns work items, dependencies, assignments, pull requests, and status. The
-epic points to it and contains no task-list checkboxes, counts, SHAs, or snapshots. `status:
-ready` means every authority is reachable and every intended operation names an owner, an honest
-control strength (advisory, deterministic local, or isolated authority), a mechanism, and failure
-behavior. A named stop may guard a later unavailable transition without blocking independent work.
+epic points to it and contains no task-list checkboxes, counts, SHAs, or snapshots.
 
-Parallel streams get a whole-design review before dispatch and a combined review after merge.
+`## Authorities` records who holds each decision or approval and the project rule that says so.
+`## Stops` names the conditions that need a human decision. `status: ready` means no blocking choice is
+open, every source resolves, and every authority names its owner and governing rule.
 
-Every pickup rereads the epic and its authorities, reconciles live state, repairs ledger drift,
-selects the highest-priority dependency-ready work, runs project gates, records durable progress,
-and repeats until the completion contract passes or a named human decision blocks work. Local
-`ledger` and `sources` references resolve relative to the epic; use durable URLs when the goal
-runs where those files are unavailable. The epic never grants merge, cleanup, credential, or
-resource authority.
+The epic is documentation. It does not say how to assign, run, review, or merge work, and it never
+grants merge, cleanup, credential, or resource authority. Local `ledger` and `sources` references
+resolve relative to the epic.
 
 ## Evidence receipt
 

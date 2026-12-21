@@ -77,25 +77,8 @@ is indexed in [the research records](../docs/research/README.md).
   condition, source pointers, progress proof, checkpoints, and compact status. Warns against loose
   backlogs and accumulated one-off instructions.
   <https://learn.chatgpt.com/use-cases/follow-goals>
-- **Effective harnesses for long-running agents, Anthropic.** Reports one-shot implementation,
-  undocumented partial work, and premature completion across fresh contexts; uses incremental work
-  and structured continuity artifacts. First-party experiment, not a universal file contract.
-  <https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents>
-- **Magentic-One, Microsoft Research.** Separates stable task planning from mutable progress
-  tracking in a two-ledger orchestrator and replans on stalls.
-  <https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/>
 - **Adding sub-issues, GitHub.** Defines project-native hierarchical work relationships and progress
   across repositories. <https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues>
-- **Git worktree documentation.** Defines linked worktrees, concurrent branch checkout, locking,
-  cleaning, and branch-in-use safeguards. <https://git-scm.com/docs/git-worktree>
-- **Git switch documentation.** Defines branch creation, detached checkout, and dirty-state behavior.
-  <https://git-scm.com/docs/git-switch>
-- **About protected branches, GitHub.** Defines required review, stale-approval dismissal,
-  conversation resolution, and merge queues.
-  <https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches>
-- **Pull requests REST API, GitHub.** Defines expected-head validation for merge requests and the
-  write permission required to merge; hard separation therefore requires a credential boundary.
-  <https://docs.github.com/en/rest/pulls/pulls>
 - **GitHub Issues and milestones.** Issues carry work discussion and assignment; milestones group
   issue and pull-request progress.
   <https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues>
@@ -112,10 +95,6 @@ is indexed in [the research records](../docs/research/README.md).
   frontier models handle them unaided. Practitioner framework decision, not a measurement; grounds
   leaving generic delivery method to the project and the model.
   <https://github.com/buildermethods/agent-os/blob/main/CHANGELOG.md>
-
-- **Superpowers issue 2587.** Every per-task review passed while a broad review found nine
-  structural defects; a design review before handoff caught seven blockers. One first-hand report
-  with measurements, Claude Code, October 2026. <https://github.com/obra/superpowers/issues/2587>
 
 ## Research Method
 
