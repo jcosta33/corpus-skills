@@ -42,7 +42,7 @@ and `## Requirements`. Add `## Boundary` only when Intent does not bound the wor
 `## Open questions` only while `draft`.
 
 When the project's tracker has a spec form, the filed issue is the spec and the local file is a
-draft: its sections map onto the form's fields, and once filed the draft's default disposition is
+draft. The human approves filing it: its sections map onto the form's fields, and once filed the draft's default disposition is
 Delete.
 
 Each requirement:

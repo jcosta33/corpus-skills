@@ -81,7 +81,8 @@ resolve.
 ## Artifact
 
 When the project's tracker has a spec form, the filed issue is the spec: write the draft below in
-the form's fields, file it through the project's route, and treat the file as spent. Otherwise the
+the form's fields and show it to the human. File it through the project's route only after they approve
+filing, unless they already asked for it to be filed. Then treat the file as spent. Otherwise the
 file is the spec.
 
 Write `<root>/.agents/artifacts/<workspace>/<ID>.md` on the same volume (drive) as the repository,
@@ -100,3 +101,7 @@ irreversible-action confirmation.
 When no downstream step needs the set, ask the human once: Delete, Leave, or Promote into
 project-owned records. Once the spec is filed, Delete is the default. After Delete, confirm every
 path is gone; a survivor blocks close.
+
+Whenever you ask the human, check the evidence first. Use a native picker where there is one: up to
+five real options, or as many as it allows, recommended first, each with a one-line rationale, and
+free text. Silence is not approval.

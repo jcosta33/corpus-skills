@@ -200,7 +200,7 @@ retry, another agent-neutral directory on the same volume, or cancel. Never fall
 storage, the repository, a temporary directory, or another volume.
 
 When the project's tracker has a form for a spec, the filed issue is the spec and the file is its
-draft.
+draft. The author files it only after the human approves filing or asked for it.
 
 ## Close
 
