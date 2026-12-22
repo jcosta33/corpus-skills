@@ -183,7 +183,7 @@
 **[CONTROLILLUSION] Control Illusion: The Failure of Instruction Hierarchies in Large Language Models.** AAAI 2026. Six leading models show persistent failures under conflicting instruction hierarchies; prompt and tuning interventions yield limited repair. <https://ojs.aaai.org/index.php/AAAI/article/view/40339> - *peer-reviewed.* Grounds: delete conflicting control instead of trusting role precedence.
 
 <a id="MASCALE"></a>
-**[MASCALE] Towards a Science of Scaling Agent Systems.** Google Research, 2025, arXiv:2512.08296. Across 180 configurations, five architectures, four benchmarks, and three model families, multi-agent gains depend on parallelizable task structure and can reverse on sequential work. <https://arxiv.org/abs/2512.08296> - *preprint with a controlled cross-model study.* Grounds: orchestration follows task topology, not task size.
+**[MASCALE] Towards a Science of Scaling Agent Systems.** Google Research, 2025, arXiv:2512.08296 (v3, April 2026). *Re-read December 2026.* Across 260 configurations, five architectures, six benchmarks, and three model families, multi-agent gains depend on parallelizable task structure and can reverse on sequential work: from +80.8% on decomposable financial reasoning to -70.0% on sequential planning, against a single agent. <https://arxiv.org/abs/2512.08296> - *preprint with a controlled cross-model study.* Grounds: orchestration follows task topology, not task size.
 
 <a id="PROMPTCOMP"></a>
 **[PROMPTCOMP] An Empirical Study on Prompt Compression for Large Language Models.** arXiv:2505.00019, 2025. Six compression methods across thirteen datasets show task-dependent effects; moderate compression can help, but shortening is not a universal quality metric. <https://arxiv.org/abs/2505.00019> - *preprint.* Grounds: measure behavior, not word count.
@@ -611,6 +611,12 @@ artifacts need an explicit path, not Cursor-directory adjacency.
 read-only file context; placement alone does not load a file.
 <https://aider.chat/docs/usage/conventions.html> Grounds: portable Corpus artifacts need an
 explicit path, not Aider-directory adjacency.
+
+<a id="FACTSWITHOUTRULES"></a>
+**[FACTSWITHOUTRULES] Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs.** Wang, Goyal, Chandrasekharan, Sundaram. **arXiv:2608.29028** (2026 preprint). *Read December 2026.* In 36 synthetic scenarios, a 25-word handoff budget kept nearly all operational facts but only **about 57%** of the markers saying how they may be used. Vague wording leaked in **73% and 50%** of cases on two models; explicit constraints kept leaks **under 15%** on all three. Privacy scenarios, not coding. Grounds (preliminary): copy binding constraints verbatim into a worker's brief.
+
+<a id="NOTYETUNDERSTOOD"></a>
+**[NOTYETUNDERSTOOD] Agents Cannot Hand Over What They Have Not Yet Understood.** Liu. **arXiv:2611.18642** (2026 preprint, single author). *Read December 2026.* Eight agents in a row inherited 300-character notes across 56 synthetic worlds. With gpt-6.1-sol, notes written from the full record scored **4.16 of 5 vs 3.77** for notes built on the previous note; one agent keeping its whole history scored 4.41. Transfer to coding work is untested. Grounds (preliminary): write a handoff from the record, never from the last summary.
 
 ## Rejected — DO NOT CITE (fabricated / misattributed / unconfirmed)
 
