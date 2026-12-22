@@ -252,7 +252,7 @@ authority.
 
 ## Universal methods
 
-Install `debloat`, `dissect`, `drill`, `panel`, `revolver` and `settle` from
+Install `consult`, `debloat`, `dissect`, `drill`, `panel` and `revolver` from
 [jcosta33/composition-skills](https://github.com/jcosta33/composition-skills).
 Install `yousure` from [jcosta33/jam-skills](https://github.com/jcosta33/jam-skills).
 
