@@ -101,6 +101,10 @@ close work whose risk requires independence.
 
 Give a fresh worker every input artifact by absolute path, the repository or worktree, one bounded
 question or method, permissions, required commands, the accepted check, and the return shape.
+Copy each constraint that binds it verbatim, with its source. Preliminary evidence suggests that
+compressed handoffs keep facts and lose the rules attached to them
+[[FACTSWITHOUTRULES]](research/sources.md#FACTSWITHOUTRULES). Write a handoff from the record, not
+from the previous summary [[NOTYETUNDERSTOOD]](research/sources.md#NOTYETUNDERSTOOD).
 Worker output is a claim index, not evidence.
 
 Parallel workers need isolated file state, and review needs the judged state preserved until final.
