@@ -1,8 +1,8 @@
 # Corpus skills
 
 Corpus gives the next person or agent a Markdown document they can work
-from. Choose the question that needs a lasting answer. A single artifact
-may be enough.
+from. The skills only write documentation. Choose the question that needs a
+lasting answer. A single artifact may be enough.
 
 ![An audit identifies which alerts fire. Research weighs muting options. A spec defines behavior. An epic bundles related specs.](docs/overview.svg)
 
@@ -27,6 +27,11 @@ npx skills add jcosta33/corpus-skills -g
 npx skills add jcosta33/corpus-skills --skill corpus-spec -g
 ```
 
+Run `npx skills update -g` later to get new versions. The skills never start
+themselves in Claude Code or Codex. Call one by name, such as `/corpus-spec` in Claude Code or
+`$corpus-spec` in Codex. Other clients may
+[behave differently](docs/method.md#invocation).
+
 ## When a sentence is enough
 
 > Correct the spelling of “Mute” in the thread menu and verify the label.
@@ -35,16 +40,16 @@ Keep a change like this in the conversation or PR. Record the result and have
 someone else independently review the final change and evidence. A boundary condition
 that multiple implementations must agree on can justify a spec.
 
-```markdown
-### AC-001 - Muting a thread silences ordinary replies for one member
-- When one member mutes a thread, an ordinary reply MUST leave the thread
-  visible without alerting that member.
-- Verify with two subscribers. Mute the thread for one of them, post a reply
-  from a third account and check that only the unmuted subscriber gets an alert.
-```
+## What a requirement looks like
 
-Artifacts live outside the repository but on its volume, at
-`<root>/.agents/artifacts/<workspace>/<ID>.md`, and move by absolute path. See [where artifacts live](docs/method.md#where-artifacts-live).
+A spec pairs each requirement with a way to check it.
+
+```markdown
+### AC-001 - Muting silences ordinary replies for one member
+- When: a third account replies in a thread that one of two subscribers muted
+- Then: the thread MUST stay visible to both, and only the other subscriber gets an alert
+- Verify with: post that reply and compare both subscribers' threads and alerts
+```
 
 ## How Corpus fits
 
@@ -52,17 +57,21 @@ Invoke a [Corpus author](skills/README.md) by name. Each writes one artifact.
 The artifact guides the work. Your project still owns the commands, tests, issue
 tracker, review and delivery rules.
 
+Artifacts live outside the repository but on its volume, at
+`<root>/.agents/artifacts/<workspace>/<ID>.md`, and move by absolute path. See [where artifacts live](docs/method.md#where-artifacts-live).
+
 [Method](docs/method.md) · [Artifact formats](docs/formats.md) · [Glossary](docs/glossary.md) · [Decision history](docs/adrs/README.md)
 
 ## Verify
 
 Run `sh scripts/lint-all.sh` to check the decision history and artifact skills.
 
-## Related catalogs
+## Related projects
 
-Each catalog works independently.
+Each project works independently.
 
-| Catalog | Use | Install |
+| Project | Use | Install |
 | --- | --- | --- |
 | [jam-skills](https://github.com/jcosta33/jam-skills) | Short conversational tasks such as judging a proposal or reporting progress. | `npx skills add jcosta33/jam-skills -g` |
 | [composition-skills](https://github.com/jcosta33/composition-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/composition-skills -g` |
+| [tracks-cli](https://github.com/jcosta33/tracks-cli) | A CLI that takes a change from an isolated Git worktree through review to merge. | [Build from source](https://github.com/jcosta33/tracks-cli#build-and-set-up) |
