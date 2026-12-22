@@ -229,6 +229,7 @@ Two consequences of that rule govern this ledger:
 | [0195](./0195-native-invocation-controls.md) | Native invocation controls | **Accepted (2026-12-15)** - updates 0192 |
 | [0196](./0196-epic-artifacts.md) | Epic artifacts | **Accepted (2026-12-15)** - updates 0189 ; updated by [0197](./0197-corpus-skills-write-documentation-only.md) |
 | [0197](./0197-corpus-skills-write-documentation-only.md) | Corpus skills write documentation only | **Accepted (2026-12-21)** - updates 0189 and 0196 |
+| [0198](./0198-approve-filing-and-ask-with-a-picker.md) | Approve filing and ask with a picker | **Accepted (2026-12-22)** - updates 0190 |
 
 ## The new kernel ADRs (0027+), by topic
 

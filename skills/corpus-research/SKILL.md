@@ -83,3 +83,7 @@ only a blocker, a failed write, incomplete verification, or an irreversible-acti
 
 When no downstream step needs the set, ask the human once: Delete, Leave, or Promote into
 project-owned records. After Delete, confirm every path is gone; a survivor blocks close.
+
+Whenever you ask the human, check the evidence first. Use a native picker where there is one: up to
+five real options, or as many as it allows, recommended first, each with a one-line rationale, and
+free text. Silence is not approval.
